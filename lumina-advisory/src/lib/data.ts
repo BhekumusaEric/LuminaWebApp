@@ -294,7 +294,7 @@ export const FOUNDER = {
     "Leadership Development",
     "Lumina Advisory",
   ],
-  image: "/images/stock/image9.png",
+  image: "/images/stock/founder.jpg",
 };
 
 export const MISSION_VISION = {
