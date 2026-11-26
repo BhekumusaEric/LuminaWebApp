@@ -417,7 +417,7 @@ export const CODE_ARTICLES: CodeArticle[] = [
       "Sometimes organisations do not need another meeting. They need a better conversation — one that creates clarity, surfaces different perspectives and connects dialogue to accountability.",
     readingTime: "6 min read",
     publishDate: "2026",
-    image: "/images/stock/image10.jpeg",
+    image: "/images/stock/insight-notebook.jpg",
     featured: false,
     body: [
       { type: "paragraph", text: "Sometimes organisations do not need another meeting. They need a better conversation." },

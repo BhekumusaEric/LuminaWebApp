@@ -41,7 +41,7 @@ export default function AboutPage() {
               className="relative aspect-[4/5] w-full overflow-hidden rounded-[1.25rem] border border-[#C8A24C]/20 shadow-[0_24px_70px_rgba(0,0,0,0.4)]"
             >
               <Image
-                src="/images/stock/image8.jpeg"
+                src="/images/stock/who-we-are.jpg"
                 alt="Lumina Advisory at work — strategy, coaching, and human development"
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
