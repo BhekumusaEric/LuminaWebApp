@@ -26,13 +26,6 @@ export default function ContactPage() {
     { label: "Phone", value: SITE.phone, icon: "Phone", href: SITE.phoneLink },
     { label: "Email", value: SITE.email, icon: "Mail", href: `mailto:${SITE.email}` },
     { label: "Location", value: SITE.location, icon: "MapPin" },
-    {
-      label: "LinkedIn",
-      value: "Lumina Advisory on LinkedIn",
-      icon: "Globe",
-      href: SITE.linkedin,
-      external: true,
-    },
   ];
 
   return (

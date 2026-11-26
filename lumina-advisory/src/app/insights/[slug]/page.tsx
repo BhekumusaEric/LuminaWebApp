@@ -32,6 +32,16 @@ export async function generateMetadata({
   return {
     title: article.title,
     description: article.summary,
+    alternates: { canonical: `/insights/${article.slug}/` },
+    openGraph: {
+      type: "article",
+      title: article.title,
+      description: article.summary,
+      url: `https://luminalegacy.co.za/insights/${article.slug}/`,
+      images: [article.image],
+      publishedTime: article.publishDate || undefined,
+    },
+    twitter: { card: "summary_large_image", images: [article.image] },
   };
 }
 

@@ -44,6 +44,12 @@ export default function Footer() {
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/60">
               {SITE.tagline}
             </p>
+            <Link
+              href="/privacy"
+              className="mt-5 inline-flex text-sm text-white/55 underline decoration-white/20 underline-offset-4 transition-colors hover:text-[#D8B96F]"
+            >
+              Privacy notice
+            </Link>
           </div>
 
           {/* Quick Links */}
@@ -94,7 +100,7 @@ export default function Footer() {
                 </a>
               </li>
               <li className="text-white/60">{SITE.location}</li>
-              <li>
+              {SITE.linkedin !== "#" && <li>
                 <a
                   href={SITE.linkedin}
                   target="_blank"
@@ -103,7 +109,7 @@ export default function Footer() {
                 >
                   LinkedIn →
                 </a>
-              </li>
+              </li>}
             </ul>
           </div>
         </div>

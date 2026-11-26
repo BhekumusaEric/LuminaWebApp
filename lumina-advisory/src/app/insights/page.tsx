@@ -6,6 +6,14 @@ export const metadata: Metadata = {
   title: "Insights",
   description:
     "Expert insights on leadership, career development, and personal growth from Lumina Advisory.",
+  alternates: { canonical: "/insights/" },
+  openGraph: {
+    title: "Leadership & Career Insights | Lumina Advisory",
+    description:
+      "Perspectives on leadership, career development, and intentional growth in South Africa.",
+    url: "https://luminalegacy.co.za/insights/",
+    images: ["/images/heroes/insights.jpg"],
+  },
 };
 
 /**

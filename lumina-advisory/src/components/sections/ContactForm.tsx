@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { motion } from "framer-motion";
+import Link from "next/link";
 import { LucideIcon } from "@/components/ui/LucideIcon";
 import { SITE } from "@/lib/data";
 
@@ -58,7 +59,27 @@ export default function ContactForm() {
         Start the Conversation.
       </h2>
 
-      {status === "success" ? (
+      {!SITE.web3forms.accessKey ? (
+        <div className="flex flex-1 flex-col items-start justify-center rounded-xl border border-[#C8A24C]/20 bg-[#C8A24C]/[0.05] p-6 md:p-8">
+          <p className="mb-3 text-base font-semibold text-white">Email us directly</p>
+          <p className="mb-6 text-sm leading-relaxed text-white/70">
+            Our message form is being set up. You can still reach us by email and we’ll be in touch shortly.
+          </p>
+          <a
+            href={`mailto:${SITE.email}?subject=${encodeURIComponent("Website enquiry")}`}
+            className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#B8931E] px-6 py-3 text-xs font-bold uppercase tracking-[0.18em] text-[#1a1410] transition-colors hover:bg-[#C8A24C]"
+          >
+            Email Lumina Advisory
+            <LucideIcon name="ArrowRight" size={14} />
+          </a>
+          <Link
+            href="/privacy"
+            className="mt-5 text-sm text-white/55 underline decoration-white/20 underline-offset-4 transition-colors hover:text-[#D8B96F]"
+          >
+            How we handle your information
+          </Link>
+        </div>
+      ) : status === "success" ? (
         <motion.div
           initial={{ opacity: 0, scale: 0.96 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -80,6 +101,8 @@ export default function ContactForm() {
           <input
             type="text"
             name="name"
+            autoComplete="name"
+            aria-label="Full name"
             placeholder="Full name"
             required
             className={inputClass}
@@ -87,6 +110,8 @@ export default function ContactForm() {
           <input
             type="email"
             name="email"
+            autoComplete="email"
+            aria-label="Email address"
             placeholder="Email address"
             required
             className={inputClass}
@@ -94,11 +119,14 @@ export default function ContactForm() {
           <input
             type="tel"
             name="phone"
+            autoComplete="tel"
+            aria-label="Contact number (optional)"
             placeholder="Contact number (optional)"
             className={inputClass}
           />
           <textarea
             name="message"
+            aria-label="Message"
             placeholder="Tell us more about your request…"
             required
             rows={5}
